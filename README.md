@@ -40,13 +40,13 @@
 
 ## 📸 Screenshots
 ### 🏠 Home Page
-![Home](public\Hozn.png)
+![Home](public/Hozn.png)
 
 ### 🏡 Property Listing
-![Properties](public\Hozn1.png)
+![Properties](public/Hozn1.png)
 
 ### 🛠️ Dashboard
-![Dashboard](public\Hozn2.png)
+![Dashboard](public/Hozn2.png)
 
 ## 🛠️ Tech Stack
 
