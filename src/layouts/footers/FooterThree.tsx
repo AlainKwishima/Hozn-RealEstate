@@ -19,7 +19,7 @@ const FooterThree = () => {
                               <Image src={footerLogo} alt="" />
                            </Link>
                         </div>
-                        <p className="mb-45 lg-mb-30">11910 Cairo Suite 210, Kafralshakh , Cairo, Egypt</p>
+                        <p className="mb-45 lg-mb-30">321st route Gasabo, Kigali, Rwanda</p>
                         <ul className="style-none d-flex align-items-center social-icon">
                            <li><Link href="#"><i className="fa-brands fa-facebook-f"></i></Link></li>
                            <li><Link href="#"><i className="fa-brands fa-twitter"></i></Link></li>
