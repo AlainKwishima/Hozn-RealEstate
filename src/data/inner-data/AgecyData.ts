@@ -29,7 +29,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_1,
       title: "American Inc",
       rating: 5,
-      desc: "4517 Washington Ave. Manchester, Kentucky 39495",
+      desc: "4517 Washington Ave. Manchester, Northern Province 39495",
       price: 100,
    },
    {
@@ -39,7 +39,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_2,
       title: "Amazon Build",
       rating: 4,
-      desc: "2118 Thornridge Cir. Syracuse, Connecticut 35624",
+      desc: "2118 Thornridge Cir. Syracuse, Southern Province 35624",
       price: 50,
    },
    {
@@ -49,7 +49,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_3,
       title: "Circle Kilo",
       rating: 5,
-      desc: "4140 Parker Rd. Allentown, New Mexico 31134",
+      desc: "4140 Parker Rd. Allentown, Eastern Province 31134",
       price: 100,
    },
    {
@@ -59,7 +59,7 @@ const agency_data: DataType[] = [
       title: "Payoneer State",
       rating: 4,
       category: "Popular",
-      desc: "2715 Ash Dr. San Jose, South Dakota 83475",
+      desc: "2715 Ash Dr. San Jose, Western Province 83475",
       price: 50,
    },
    {
@@ -69,7 +69,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_5,
       title: "MegaZone",
       rating: 3,
-      desc: "8502 Preston Rd. Inglewood, Maine 98380",
+      desc: "8502 Preston Rd. Inglewood, Kigali Province 98380",
       price: 30,
    },
    {
@@ -79,7 +79,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_6,
       title: "Muri Retailers Inc",
       rating: 5,
-      desc: "2118 Thornridge Cir. Syracuse, Connecticut 35624",
+      desc: "2118 Thornridge Cir. Syracuse, Southern Province 35624",
       price: 150,
    },
    {
@@ -88,7 +88,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_7,
       title: "Modernizer",
       rating: 3,
-      desc: "4517 Washington Ave. Manchester, Kentucky 39495",
+      desc: "4517 Washington Ave. Manchester, Northern Province 39495",
       price: 30,
    },
    {
@@ -99,7 +99,7 @@ const agency_data: DataType[] = [
       title: "American Inc",
       rating: 5,
       category: "Popular",
-      desc: "2972 Westheimer Rd. Santa Ana, Illinois 85486",
+      desc: "2972 Westheimer Rd. Santa Ana, Kigali Province 85486",
       price: 150,
    },
    {
@@ -109,7 +109,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_9,
       title: "SolidBuilders",
       rating: 5,
-      desc: "3891 Ranchview Dr. Richardson, California 62639",
+      desc: "3891 Ranchview Dr. Richardson, Kigali 62639",
       price: 150,
    },
    {
@@ -118,7 +118,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_7,
       title: "Modernizer",
       rating: 3,
-      desc: "4517 Washington Ave. Manchester, Kentucky 39495",
+      desc: "4517 Washington Ave. Manchester, Northern Province 39495",
       price: 30,
    },
    {
@@ -129,7 +129,7 @@ const agency_data: DataType[] = [
       title: "American Inc",
       rating: 2,
       category: "Popular",
-      desc: "2972 Westheimer Rd. Santa Ana, Illinois 85486",
+      desc: "2972 Westheimer Rd. Santa Ana, Kigali Province 85486",
       price: 20,
    },
    {
@@ -139,7 +139,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_9,
       title: "SolidBuilders",
       rating: 5,
-      desc: "3891 Ranchview Dr. Richardson, California 62639",
+      desc: "3891 Ranchview Dr. Richardson, Kigali 62639",
       price: 100,
    },
    {
@@ -148,7 +148,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_1,
       title: "American Inc",
       rating: 1,
-      desc: "4517 Washington Ave. Manchester, Kentucky 39495",
+      desc: "4517 Washington Ave. Manchester, Northern Province 39495",
       price: 10,
    },
    {
@@ -158,7 +158,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_2,
       title: "Amazon Build",
       rating: 4,
-      desc: "2118 Thornridge Cir. Syracuse, Connecticut 35624",
+      desc: "2118 Thornridge Cir. Syracuse, Southern Province 35624",
       price: 50,
    },
    {
@@ -168,7 +168,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_3,
       title: "Circle Kilo",
       rating: 5,
-      desc: "4140 Parker Rd. Allentown, New Mexico 31134",
+      desc: "4140 Parker Rd. Allentown, Eastern Province 31134",
       price: 150,
    },
    {
@@ -178,7 +178,7 @@ const agency_data: DataType[] = [
       title: "Payoneer State",
       rating: 4,
       category: "Popular",
-      desc: "2715 Ash Dr. San Jose, South Dakota 83475",
+      desc: "2715 Ash Dr. San Jose, Western Province 83475",
       price: 50,
    },
    {
@@ -188,7 +188,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_5,
       title: "MegaZone",
       rating: 2,
-      desc: "8502 Preston Rd. Inglewood, Maine 98380",
+      desc: "8502 Preston Rd. Inglewood, Kigali Province 98380",
       price: 20,
    },
    {
@@ -198,7 +198,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_6,
       title: "Muri Retailers Inc",
       rating: 5,
-      desc: "2118 Thornridge Cir. Syracuse, Connecticut 35624",
+      desc: "2118 Thornridge Cir. Syracuse, Southern Province 35624",
       price: 200,
    },
    {
@@ -208,7 +208,7 @@ const agency_data: DataType[] = [
       title: "Payoneer State",
       rating: 4,
       category: "Popular",
-      desc: "2715 Ash Dr. San Jose, South Dakota 83475",
+      desc: "2715 Ash Dr. San Jose, Western Province 83475",
       price: 50,
    },
    {
@@ -218,7 +218,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_5,
       title: "MegaZone",
       rating: 3,
-      desc: "8502 Preston Rd. Inglewood, Maine 98380",
+      desc: "8502 Preston Rd. Inglewood, Kigali Province 98380",
       price: 30,
    },
    {
@@ -228,7 +228,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_6,
       title: "Muri Retailers Inc",
       rating: 5,
-      desc: "2118 Thornridge Cir. Syracuse, Connecticut 35624",
+      desc: "2118 Thornridge Cir. Syracuse, Southern Province 35624",
       price: 100,
    },
    {
@@ -237,7 +237,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_1,
       title: "American Inc",
       rating: 5,
-      desc: "4517 Washington Ave. Manchester, Kentucky 39495",
+      desc: "4517 Washington Ave. Manchester, Northern Province 39495",
       price: 100,
    },
    {
@@ -247,7 +247,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_2,
       title: "Amazon Build",
       rating: 4,
-      desc: "2118 Thornridge Cir. Syracuse, Connecticut 35624",
+      desc: "2118 Thornridge Cir. Syracuse, Southern Province 35624",
       price: 60,
    },
    {
@@ -257,7 +257,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_3,
       title: "Circle Kilo",
       rating: 5,
-      desc: "4140 Parker Rd. Allentown, New Mexico 31134",
+      desc: "4140 Parker Rd. Allentown, Eastern Province 31134",
       price: 90,
    },
    {
@@ -266,7 +266,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_7,
       title: "Modernizer",
       rating: 3,
-      desc: "4517 Washington Ave. Manchester, Kentucky 39495",
+      desc: "4517 Washington Ave. Manchester, Northern Province 39495",
       price: 30,
    },
    {
@@ -277,7 +277,7 @@ const agency_data: DataType[] = [
       title: "American Inc",
       rating: 5,
       category: "Popular",
-      desc: "2972 Westheimer Rd. Santa Ana, Illinois 85486",
+      desc: "2972 Westheimer Rd. Santa Ana, Kigali Province 85486",
       price: 90,
    },
    {
@@ -287,7 +287,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_9,
       title: "SolidBuilders",
       rating: 5,
-      desc: "3891 Ranchview Dr. Richardson, California 62639",
+      desc: "3891 Ranchview Dr. Richardson, Kigali 62639",
       price: 100,
    },
    {
@@ -296,7 +296,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_1,
       title: "American Inc",
       rating: 5,
-      desc: "4517 Washington Ave. Manchester, Kentucky 39495",
+      desc: "4517 Washington Ave. Manchester, Northern Province 39495",
       price: 100,
    },
    {
@@ -306,7 +306,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_2,
       title: "Amazon Build",
       rating: 4,
-      desc: "2118 Thornridge Cir. Syracuse, Connecticut 35624",
+      desc: "2118 Thornridge Cir. Syracuse, Southern Province 35624",
       price: 50,
    },
    {
@@ -316,7 +316,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_3,
       title: "Circle Kilo",
       rating: 5,
-      desc: "4140 Parker Rd. Allentown, New Mexico 31134",
+      desc: "4140 Parker Rd. Allentown, Eastern Province 31134",
       price: 100,
    },
    {
@@ -326,7 +326,7 @@ const agency_data: DataType[] = [
       title: "Payoneer State",
       rating: 4,
       category: "Popular",
-      desc: "2715 Ash Dr. San Jose, South Dakota 83475",
+      desc: "2715 Ash Dr. San Jose, Western Province 83475",
       price: 50,
    },
    {
@@ -336,7 +336,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_5,
       title: "MegaZone",
       rating: 3,
-      desc: "8502 Preston Rd. Inglewood, Maine 98380",
+      desc: "8502 Preston Rd. Inglewood, Kigali Province 98380",
       price: 30,
    },
    {
@@ -346,7 +346,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_6,
       title: "Muri Retailers Inc",
       rating: 5,
-      desc: "2118 Thornridge Cir. Syracuse, Connecticut 35624",
+      desc: "2118 Thornridge Cir. Syracuse, Southern Province 35624",
       price: 150,
    },
    {
@@ -355,7 +355,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_7,
       title: "Modernizer",
       rating: 3,
-      desc: "4517 Washington Ave. Manchester, Kentucky 39495",
+      desc: "4517 Washington Ave. Manchester, Northern Province 39495",
       price: 30,
    },
    {
@@ -366,7 +366,7 @@ const agency_data: DataType[] = [
       title: "American Inc",
       rating: 5,
       category: "Popular",
-      desc: "2972 Westheimer Rd. Santa Ana, Illinois 85486",
+      desc: "2972 Westheimer Rd. Santa Ana, Kigali Province 85486",
       price: 150,
    },
    {
@@ -376,7 +376,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_9,
       title: "SolidBuilders",
       rating: 5,
-      desc: "3891 Ranchview Dr. Richardson, California 62639",
+      desc: "3891 Ranchview Dr. Richardson, Kigali 62639",
       price: 150,
    },
    {
@@ -385,7 +385,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_7,
       title: "Modernizer",
       rating: 3,
-      desc: "4517 Washington Ave. Manchester, Kentucky 39495",
+      desc: "4517 Washington Ave. Manchester, Northern Province 39495",
       price: 30,
    },
    {
@@ -396,7 +396,7 @@ const agency_data: DataType[] = [
       title: "American Inc",
       rating: 2,
       category: "Popular",
-      desc: "2972 Westheimer Rd. Santa Ana, Illinois 85486",
+      desc: "2972 Westheimer Rd. Santa Ana, Kigali Province 85486",
       price: 20,
    },
    {
@@ -406,7 +406,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_9,
       title: "SolidBuilders",
       rating: 5,
-      desc: "3891 Ranchview Dr. Richardson, California 62639",
+      desc: "3891 Ranchview Dr. Richardson, Kigali 62639",
       price: 100,
    },
    {
@@ -415,7 +415,7 @@ const agency_data: DataType[] = [
       thumb: agencyThumb_1,
       title: "American Inc",
       rating: 1,
-      desc: "4517 Washington Ave. Manchester, Kentucky 39495",
+      desc: "4517 Washington Ave. Manchester, Northern Province 39495",
       price: 10,
    },
 ]

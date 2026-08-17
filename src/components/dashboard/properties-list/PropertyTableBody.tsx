@@ -38,7 +38,7 @@ const list_data: DataType[] = [
    {
       id: 2,
       title: "White House villa",
-      address: "Ranchview, California, USA",
+      address: "Ranchview, Kigali, Rwanda",
       price: 42130,
       date: "09 Jan, 2023",
       view: 0,
@@ -48,8 +48,8 @@ const list_data: DataType[] = [
    },
    {
       id: 3,
-      title: "Luxury villa in Dal lake",
-      address: "Muza link road, ca, usa",
+      title: "Luxury villa in Lake Kivu",
+      address: "KN 5 Rd, Kigali, Rwanda",
       price: 2370,
       date: "17 Oct, 2022",
       view: 0,
@@ -60,7 +60,7 @@ const list_data: DataType[] = [
    {
       id: 4,
       title: "Wooden World",
-      address: "Board Baxar, Califronia, USA",
+      address: "Board Baxar, Califronia, Rwanda",
       price: 63300,
       date: "23 Sep, 2022",
       view: 970,

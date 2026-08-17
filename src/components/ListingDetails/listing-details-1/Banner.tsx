@@ -4,10 +4,10 @@ const ListingDetailsBanner = () => {
    return (
       <div className="row">
          <div className="col-lg-6">
-            <h3 className="property-titlee">Luxury Apartments on California.</h3>
+            <h3 className="property-titlee">Luxury Apartments on Kigali.</h3>
             <div className="d-flex flex-wrap mt-10">
                <div className="list-type text-uppercase border-20 mt-15 me-3">FOR SELL</div>
-               <div className="address mt-15"><i className="bi bi-geo-alt"></i> 3891 Ranchview Dr. Richardson, California
+               <div className="address mt-15"><i className="bi bi-geo-alt"></i> 3891 Ranchview Dr. Richardson, Kigali
                </div>
             </div>
          </div>

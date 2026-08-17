@@ -22,37 +22,37 @@ const location_data: DataType[] = [
       id: 1,
       flag: flag_1,
       title: "United States",
-      desc: "32 link road, Mega Mall. California, USA",
+      desc: "32 link road, Mega Mall. Kigali, Rwanda",
    },
    {
       id: 2,
       flag: flag_2,
       title: "Brazil",
-      desc: "32 link road, Mega Mall. California, USA",
+      desc: "32 link road, Mega Mall. Kigali, Rwanda",
    },
    {
       id: 3,
       flag: flag_3,
       title: "Russia",
-      desc: "32 link road, Mega Mall. California, USA",
+      desc: "32 link road, Mega Mall. Kigali, Rwanda",
    },
    {
       id: 4,
       flag: flag_4,
       title: "Congo",
-      desc: "32 link road, Mega Mall. California, USA",
+      desc: "32 link road, Mega Mall. Kigali, Rwanda",
    },
    {
       id: 5,
       flag: flag_5,
       title: "India",
-      desc: "32 link road, Mega Mall. California, USA",
+      desc: "32 link road, Mega Mall. Kigali, Rwanda",
    },
    {
       id: 6,
       flag: flag_6,
       title: "Australia",
-      desc: "32 link road, Mega Mall. California, USA",
+      desc: "32 link road, Mega Mall. Kigali, Rwanda",
    },
 ]
 
@@ -66,7 +66,7 @@ const country_data: CountryDataType[] = [
    {
       title: "Asia Pacific",
       class_name: "d-flex flex-wrap",
-      country: ["Australia", "Dubai", "India", "Singapore", "Hong Kong"],
+      country: ["Australia", "Kigali", "India", "Singapore", "Hong Kong"],
    },
    {
       title: "South America",
@@ -125,10 +125,10 @@ const FancyBannerOne = () => {
                <div className="text-slide-wrapper">
 						<div className="marquee">
 						  <p>
-							Dubai . America . Canada .
+							Kigali . America . Canada .
 						  </p>
 						  <p>
-							Dubai . America . Canada .
+							Kigali . America . Canada .
 						  </p>
 						</div>
 					</div>

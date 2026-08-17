@@ -19,14 +19,14 @@ const feedback_data: DataType[] = [
       id: 1,
       blockquote: (<>Quick solutions coupled with extraordinary <span>performance</span> a recommendation that&apos;s unequivocal.</>),
       name: "Musa Delimuza",
-      country: "Miami, USA",
+      country: "Rubavu, Rwanda",
       img: feedbackImg_1,
    },
    {
       id: 2,
       blockquote: (<>Found our dream home. Great <span>Business</span> with them. To thank you for excellent service. Will take again sure.</>),
       name: "Alina Cruse",
-      country: "Miami, USA",
+      country: "Rubavu, Rwanda",
       img: feedbackImg_2,
    },
    {

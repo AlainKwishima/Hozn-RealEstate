@@ -77,7 +77,7 @@ const AddressAndLocation = () => {
                   <label htmlFor="">State*</label>
                   <NiceSelect className="nice-select"
                      options={[
-                        { value: "1", text: "Maine" },
+                        { value: "1", text: "Kigali Province" },
                         { value: "2", text: "Tokyo" },
                         { value: "3", text: "Delhi" },
                         { value: "4", text: "Shanghai" },

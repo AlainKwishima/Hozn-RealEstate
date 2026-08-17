@@ -114,7 +114,7 @@ const Offcanvas = ({ offCanvas, setOffCanvas }: any) => {
 
                   <div className="address-block mt-50">
                      <h4 className="title pb-15">Our Address</h4>
-                     <p>Chowrastar Mirpur- 1210, Sangu <br />River, Dhaka</p>
+                     <p>Chowrastar Mirpur- 1210, Sangu <br />River, Kigali</p>
                      <p>Urgent issue? call us at <br /><Link href="tel:310.841.5500">310.841.5500</Link></p>
                   </div>
                   <ul

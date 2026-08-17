@@ -30,13 +30,13 @@ const AgencyDetailsSidebar = () => {
                      <div className="label">Location</div>
                      <NiceSelect className="nice-select rounded-0"
                         options={[
-                           { value: "01", text: "Dhanmondi, Dhaka" },
-                           { value: "02", text: "Acapulco, Mexico" },
-                           { value: "03", text: "Berlin, Germany" },
-                           { value: "04", text: "Cannes, France" },
-                           { value: "05", text: "Delhi, India" },
-                           { value: "06", text: "Giza, Egypt" },
-                           { value: "07", text: "Havana, Cuba" },
+                           { value: "01", text: "Kicukiro, Kigali" },
+                           { value: "02", text: "Rubavu, Western Province" },
+                           { value: "03", text: "Musanze, Northern Province" },
+                           { value: "04", text: "Gisenyi, Western Province" },
+                           { value: "05", text: "Huye, Southern Province" },
+                           { value: "06", text: "Muhanga, Southern Province" },
+                           { value: "07", text: "Rwamagana, Eastern Province" },
                         ]}
                         defaultCurrent={0}
                         onChange={selectHandler}

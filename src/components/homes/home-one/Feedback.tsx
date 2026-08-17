@@ -31,7 +31,7 @@ const feedback_data: DataType[] = [
       id: 2,
       img: feadbackImg_2,
       title: "Sofia Rena",
-      country: "New York, USA",
+      country: "Kigali, Rwanda",
       desc: "Efficient, knowledgeable, & made our home search a smooth experience. Highly recommended agency!",
       rating_count: 4.5,
       total_rating: 10
@@ -40,7 +40,7 @@ const feedback_data: DataType[] = [
       id: 3,
       img: feadbackImg_3,
       title: "Rashed Kabir",
-      country: "Dhaka, BD",
+      country: "Kigali, BD",
       desc: "Efficient, knowledgeable, & made our home search a smooth experience. Highly recommended agency!",
       rating_count: 4.8,
       total_rating: 11

@@ -41,13 +41,13 @@ const DropdownTwo = ({
                      <div className="label">Location</div>
                      <NiceSelect className="nice-select location"
                         options={[
-                           { value: "washington", text: "Washington DC" },
-                           { value: "mexico", text: "Acapulco, Mexico" },
-                           { value: "germany", text: "Berlin, Germany" },
-                           { value: "france", text: "Cannes, France" },
-                           { value: "india", text: "Delhi, India" },
-                           { value: "giza", text: "Giza, Egypt" },
-                           { value: "cuba", text: "Havana, Cuba" },
+                           { value: "washington", text: "Musanze" },
+                           { value: "rubavu", text: "Rubavu, Western Province" },
+                           { value: "musanze", text: "Musanze, Northern Province" },
+                           { value: "gisenyi", text: "Gisenyi, Western Province" },
+                           { value: "huye", text: "Huye, Southern Province" },
+                           { value: "muhanga", text: "Muhanga, Southern Province" },
+                           { value: "rwamagana", text: "Rwamagana, Eastern Province" },
                         ]}
                         defaultCurrent={0}
                         onChange={handleLocationChange}

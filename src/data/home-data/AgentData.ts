@@ -19,7 +19,7 @@ const agent_data: DataType[] = [
       id: 1,
       page: "home_1",
       thumb: agentThumb_1,
-      title: "Mark Filo",
+      title: "Alain Kwishima",
       desc: "CEO & Founder",
    },
    {

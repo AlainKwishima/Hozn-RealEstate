@@ -32,7 +32,7 @@ const FancyBannerOne = ({ style }: any) => {
 
                         <div className="col-md-7 d-flex">
                            <div className="gutter w-100 h-100">
-                              <p>Mirpur 10, National Stadium, 1210, Dhaka, BD</p>
+                              <p>Mirpur 10, National Stadium, 1210, Kigali, BD</p>
                               <h2 className="price text-center">$28,100.00</h2>
                               <ul className="style-none d-flex feature">
                                  <li>

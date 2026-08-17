@@ -39,7 +39,7 @@ const content_data: ContentType = {
          count: "02",
          icon: projectDetailsIcon_2,
          title: "Client Name",
-         desc: "Mariona Adisson, California",
+         desc: "Mariona Adisson, Kigali",
       },
       {
          count: "03",

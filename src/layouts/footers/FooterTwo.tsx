@@ -21,7 +21,7 @@ interface ContentType {
 const footer_content: ContentType = {
    title: "Our Newsletter",
    desc_1: "Get instant news by subscribe to our newsletter",
-   desc_2: "11910 Cairo Suite 210, Kafralshakh , Cairo, Egypt",
+   desc_2: "11910 Kigali Suite 210, Kafralshakh , Kigali, Rwanda",
    email: "Emile@gmail.com",
    number: "+210 0000-0000",
    icon: ["facebook-f", "twitter", "instagram"],

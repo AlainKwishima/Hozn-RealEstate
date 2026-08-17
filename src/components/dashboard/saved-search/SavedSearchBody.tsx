@@ -22,7 +22,7 @@ const table_data: DataType[] = [
    },
    {
       id: 3,
-      title: "Villa in California with pool",
+      title: "Villa in Kigali with pool",
       date: "16 Jun, 2023"
    },
    {
@@ -32,7 +32,7 @@ const table_data: DataType[] = [
    },
    {
       id: 5,
-      title: "Flat for Rent USA",
+      title: "Flat for Rent Rwanda",
       date: "14 Feb, 2023"
    },
    {

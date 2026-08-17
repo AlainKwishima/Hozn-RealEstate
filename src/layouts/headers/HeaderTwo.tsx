@@ -31,11 +31,7 @@ const HeaderTwo = ({ style_1, style_2 }: any) => {
 
                      <div className="right-widget ms-auto me-3 me-lg-0 order-lg-3">
                         <ul className="d-flex align-items-center style-none">
-                           {!style_2 ? (<><li className="d-flex align-items-center login-btn-one">
-                              <i className="fa-regular fa-lock"></i>
-                              <Link href="#" data-bs-toggle="modal" data-bs-target="#loginModal" className="fw-500 tran3s">
-                                 Login <span className="d-none d-sm-inline-block"> {""} / Sign up</span></Link>
-                           </li>
+                           {!style_2 ? (<>
                               <li className="d-none d-md-inline-block ms-3 ms-xl-4 me-xl-4">
                                  <Link href="dashboard/add-property" className={style_1 ? "btn-ten" : "btn-two rounded-0"} target="_blank">
                                     <span>Add Listing</span> <i className="fa-thin fa-arrow-up-right"></i>
@@ -50,9 +46,7 @@ const HeaderTwo = ({ style_1, style_2 }: any) => {
                                     <i className="fa-regular fa-phone-volume"></i>
                                     <Link href="tel:+210-0000-0000" className="tran3s">+210-0000-0000</Link>
                                  </li>
-                                 <li>
-                                    <Link href="#" data-bs-toggle="modal" data-bs-target="#loginModal" className="login-btn-two rounded-circle tran3s d-flex align-items-center justify-content-center"><i className="fa-regular fa-lock"></i></Link>
-                                 </li>
+
                                  <li>
                                     <a onClick={() => setIsSearch(true)} style={{ cursor: "pointer" }} className="search-btn-one rounded-circle tran3s d-flex align-items-center justify-content-center"><i className="bi bi-search"></i></a>
                                  </li>

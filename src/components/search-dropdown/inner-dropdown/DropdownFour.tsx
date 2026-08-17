@@ -85,13 +85,13 @@ const DropdownFour = ({
                                        <div className="label">Location</div>
                                        <NiceSelect className="nice-select location fw-normal"
                                           options={[
-                                             { value: "washington", text: "Washington DC" },
-                                             { value: "mexico", text: "Acapulco, Mexico" },
-                                             { value: "germany", text: "Berlin, Germany" },
-                                             { value: "france", text: "Cannes, France" },
-                                             { value: "india", text: "Delhi, India" },
-                                             { value: "giza", text: "Giza, Egypt" },
-                                             { value: "cuba", text: "Havana, Cuba" },
+                                             { value: "washington", text: "Musanze" },
+                                             { value: "rubavu", text: "Rubavu, Western Province" },
+                                             { value: "musanze", text: "Musanze, Northern Province" },
+                                             { value: "gisenyi", text: "Gisenyi, Western Province" },
+                                             { value: "huye", text: "Huye, Southern Province" },
+                                             { value: "muhanga", text: "Muhanga, Southern Province" },
+                                             { value: "rwamagana", text: "Rwamagana, Eastern Province" },
                                           ]}
                                           defaultCurrent={0}
                                           onChange={handleLocationChange}
@@ -141,13 +141,13 @@ const DropdownFour = ({
                                        <div className="label">Location</div>
                                        <NiceSelect className="nice-select location fw-normal"
                                           options={[
-                                             { value: "mexico", text: "Acapulco, Mexico" },
-                                             { value: "washington", text: "Washington DC" },
-                                             { value: "germany", text: "Berlin, Germany" },
-                                             { value: "france", text: "Cannes, France" },
-                                             { value: "india", text: "Delhi, India" },
-                                             { value: "giza", text: "Giza, Egypt" },
-                                             { value: "cuba", text: "Havana, Cuba" },
+                                             { value: "rubavu", text: "Rubavu, Western Province" },
+                                             { value: "washington", text: "Musanze" },
+                                             { value: "musanze", text: "Musanze, Northern Province" },
+                                             { value: "gisenyi", text: "Gisenyi, Western Province" },
+                                             { value: "huye", text: "Huye, Southern Province" },
+                                             { value: "muhanga", text: "Muhanga, Southern Province" },
+                                             { value: "rwamagana", text: "Rwamagana, Eastern Province" },
                                           ]}
                                           defaultCurrent={0}
                                           onChange={handleLocationChange}
@@ -197,13 +197,13 @@ const DropdownFour = ({
                                        <div className="label">Location</div>
                                        <NiceSelect className="nice-select location fw-normal"
                                           options={[
-                                             { value: "france", text: "Cannes, France" },
-                                             { value: "washington", text: "Washington DC" },
-                                             { value: "mexico", text: "Acapulco, Mexico" },
-                                             { value: "germany", text: "Berlin, Germany" },
-                                             { value: "india", text: "Delhi, India" },
-                                             { value: "giza", text: "Giza, Egypt" },
-                                             { value: "cuba", text: "Havana, Cuba" },
+                                             { value: "gisenyi", text: "Gisenyi, Western Province" },
+                                             { value: "washington", text: "Musanze" },
+                                             { value: "rubavu", text: "Rubavu, Western Province" },
+                                             { value: "musanze", text: "Musanze, Northern Province" },
+                                             { value: "huye", text: "Huye, Southern Province" },
+                                             { value: "muhanga", text: "Muhanga, Southern Province" },
+                                             { value: "rwamagana", text: "Rwamagana, Eastern Province" },
                                           ]}
                                           defaultCurrent={0}
                                           onChange={handleLocationChange}

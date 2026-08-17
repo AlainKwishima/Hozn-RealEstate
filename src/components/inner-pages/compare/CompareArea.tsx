@@ -21,14 +21,14 @@ const compare_data: Datatype[] = [
       tag: "For Sell",
       thumb: compareThumb_1,
       title: "Blueberry villa",
-      desc: "2972 Westheimer Rd. Santa Ana, Illinois 85486",
+      desc: "2972 Westheimer Rd. Santa Ana, Kigali Province 85486",
    },
    {
       id: 2,
       tag: "For Sell",
       thumb: compareThumb_2,
       title: "Orkit Flat",
-      desc: "2118 Thornridge Cir. Syracuse, Connecticut 35624",
+      desc: "2118 Thornridge Cir. Syracuse, Southern Province 35624",
    },
    {
       id: 3,
